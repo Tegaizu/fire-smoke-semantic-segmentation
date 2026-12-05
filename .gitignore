@@ -1,0 +1,39 @@
+# MATLAB temporary files
+*.asv
+*.autosave
+*.m~
+*.mex*
+*.slxc
+slprj/
+
+# Large trained networks
+DeepLabV3Plus_ResNet50_FireSmoke.mat
+DeepLabV3Plus_ResNet50_30epoch_FireSmoke.mat
+
+# Raw datasets and generated masks
+/train/*
+!/train/*.m
+
+/valid/*
+!/valid/*.m
+
+/test/*
+!/test/*.m
+
+# Compressed datasets
+*.zip
+*.rar
+*.7z
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+
+# Temporary files
+*.tmp
+*.log
+# Saved datastore containing local file references
+/DeepLabv3+/DeepLab_Test_Metrics.mattempCodeRunnerFile.m
